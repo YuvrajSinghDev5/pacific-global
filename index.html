@@ -1,0 +1,837 @@
+<!doctype html>
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Pacific Global | Crafted with Italian Precision</title>
+    <meta
+      content="India's premium pasta and cereal manufacturer. State-of-the-art Italian dry pasta plant."
+      name="description"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#D4AF37",
+              "background-light": "#FDFCF9",
+              "background-dark": "#121212",
+              "surface-dark": "#1E1E1E",
+              "surface-light": "#FFFFFF",
+            },
+            fontFamily: {
+              display: ["'Playfair Display'", "serif"],
+              sans: ["'Inter'", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+            },
+          },
+        },
+      };
+    </script>
+    <style type="text/tailwindcss">
+      .diagonal-pattern {
+        background-image: repeating-linear-gradient(
+          45deg,
+          rgba(212, 175, 55, 0.03) 0px,
+          rgba(212, 175, 55, 0.03) 1px,
+          transparent 1px,
+          transparent 10px
+        );
+      }
+      .hero-overlay {
+        background: linear-gradient(
+          to bottom,
+          rgba(18, 18, 18, 0.8) 0%,
+          rgba(18, 18, 18, 0.95) 100%
+        );
+      }
+      .mobile-menu-open {
+        overflow: hidden;
+      }
+      #mobile-menu-overlay {
+        display: none;
+      }
+      #mobile-menu-overlay.active {
+        display: flex;
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 transition-colors duration-300"
+  >
+    <nav
+      class="fixed w-full z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16 md:h-20">
+          <div
+            class="flex items-center gap-2 cursor-pointer"
+            onclick="window.location.href = 'index.html'"
+          >
+            <span
+              class="font-display text-lg md:text-2xl font-bold tracking-tight"
+              >PACIFIC GLOBAL</span
+            >
+          </div>
+          <div
+            class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide"
+          >
+            <a class="hover:text-primary transition-colors" href="#about"
+              >About</a
+            >
+            <a class="hover:text-primary transition-colors" href="#portfolio"
+              >Products</a
+            >
+            <a class="hover:text-primary transition-colors" href="#brands"
+              >Manufacturing</a
+            >
+            <a class="hover:text-primary transition-colors" href="#brands"
+              >Brands</a
+            >
+            <a class="hover:text-primary transition-colors" href="#contact"
+              >Contact</a
+            >
+            <button
+              class="bg-primary hover:bg-opacity-90 text-white px-6 py-2.5 rounded transition-all"
+              onclick="
+                document
+                  .getElementById('contact')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Partner With Us
+            </button>
+          </div>
+          <button
+            class="md:hidden text-primary p-2"
+            onclick="
+              document
+                .getElementById('mobile-menu-overlay')
+                .classList.toggle('active');
+              document.body.classList.toggle('mobile-menu-open');
+            "
+          >
+            <span class="material-symbols-outlined text-3xl">menu</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div
+      class="fixed inset-0 z-[60] bg-background-dark flex-col items-center justify-center p-8 transition-all duration-300"
+      id="mobile-menu-overlay"
+    >
+      <button
+        class="absolute top-4 right-4 text-primary p-2"
+        onclick="
+          document
+            .getElementById('mobile-menu-overlay')
+            .classList.remove('active');
+          document.body.classList.remove('mobile-menu-open');
+        "
+      >
+        <span class="material-symbols-outlined text-4xl">close</span>
+      </button>
+      <div class="flex flex-col items-center space-y-8 text-center">
+        <div class="flex items-center gap-2 mb-8">
+          <span
+            class="font-display text-2xl font-bold tracking-tight text-white"
+            >PACIFIC GLOBAL</span
+          >
+        </div>
+        <a
+          class="text-2xl font-display text-white hover:text-primary transition-colors"
+          href="#about"
+          >About</a
+        >
+        <a
+          class="text-2xl font-display text-white hover:text-primary transition-colors"
+          href="#portfolio"
+          >Products</a
+        >
+        <a
+          class="text-2xl font-display text-white hover:text-primary transition-colors"
+          href="#brands"
+          >Manufacturing</a
+        >
+        <a
+          class="text-2xl font-display text-white hover:text-primary transition-colors"
+          href="#brands"
+          >Brands</a
+        >
+        <a
+          class="text-2xl font-display text-white hover:text-primary transition-colors"
+          href="#contact"
+          >Contact</a
+        >
+        <button
+          class="bg-primary text-white w-full py-4 rounded-lg font-bold mt-4"
+          onclick="
+            document
+              .getElementById('contact')
+              .scrollIntoView({ behavior: 'smooth' });
+            document
+              .getElementById('mobile-menu-overlay')
+              .classList.remove('active');
+            document.body.classList.remove('mobile-menu-open');
+          "
+        >
+          Partner With Us
+        </button>
+      </div>
+    </div>
+    <section
+      class="relative h-screen flex items-center justify-center overflow-hidden"
+    >
+      <img
+        alt="Premium Pasta Background"
+        class="absolute inset-0 w-full h-full object-cover"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtE_Yjvok67FTsbGfhBw6e9c3oO4BbumT4uYGVeP9FIzskxrAu5mde39N94jTOo_qmOSN1T4sUOZJu8RUtN4jyVGiFpGP6WOhlsmOBEDol71wW5FnF150WwE0yxaH-UnzdoHxqK_mmEQ9pmApxExlrhnozBIGqi3xvFoRJkBFkF-fc9I02zVCsWlIXc-W7aM24lZCAXYq3ja1lv7jt1btPEIUzt9UR_B3NsKouAnQN59MNGqejjWLKzjKimli639va5g94SuTtHcg"
+      />
+      <div class="absolute inset-0 hero-overlay"></div>
+      <div class="relative z-10 text-center px-6 max-w-4xl">
+        <h1
+          class="font-display text-4xl sm:text-6xl md:text-8xl text-white mb-6 leading-[1.1]"
+        >
+          Crafted with <br /><span class="italic text-primary"
+            >Italian Precision.</span
+          >
+        </h1>
+        <p
+          class="text-slate-300 text-base md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed"
+        >
+          India's premium pasta and cereal manufacturer — from Pithampur's
+          industrial heart to national shelves.
+        </p>
+        <div
+          class="flex flex-col gap-4 justify-center max-w-xs mx-auto md:max-w-none md:flex-row"
+        >
+          <a
+            class="bg-primary text-white px-10 py-4 rounded font-semibold text-lg hover:bg-opacity-90 transition-all flex items-center justify-center gap-2"
+            href="#portfolio"
+          >
+            Explore Products
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+          <a
+            class="border border-white/30 text-white px-10 py-4 rounded font-semibold text-lg hover:bg-white/10 transition-all backdrop-blur-sm"
+            href="#contact"
+          >
+            Contact Us
+          </a>
+        </div>
+      </div>
+      <div class="absolute bottom-6 left-1/2 -translate-x-1/2">
+        <span
+          class="material-symbols-outlined text-white/50 text-3xl animate-bounce"
+          >keyboard_arrow_down</span
+        >
+      </div>
+    </section>
+    <section
+      class="py-12 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-surface-dark"
+    >
+      <div class="max-w-7xl mx-auto px-4">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 text-center"
+        >
+          <div class="space-y-2">
+            <span class="material-symbols-outlined text-primary text-4xl"
+              >business</span
+            >
+            <h3 class="text-3xl font-bold">2015</h3>
+            <p class="text-sm uppercase tracking-widest text-slate-500">
+              Year Founded
+            </p>
+          </div>
+          <div class="space-y-2">
+            <span class="material-symbols-outlined text-primary text-4xl"
+              >groups</span
+            >
+            <h3 class="text-3xl font-bold">200+</h3>
+            <p class="text-sm uppercase tracking-widest text-slate-500">
+              Employees
+            </p>
+          </div>
+          <div class="space-y-2">
+            <span class="material-symbols-outlined text-primary text-4xl"
+              >grade</span
+            >
+            <h3 class="text-3xl font-bold">4.7/5</h3>
+            <p class="text-sm uppercase tracking-widest text-slate-500">
+              Justdial Rating
+            </p>
+          </div>
+          <div class="space-y-2">
+            <span class="material-symbols-outlined text-primary text-4xl"
+              >settings_input_component</span
+            >
+            <h3 class="text-3xl font-bold uppercase">Italian</h3>
+            <p class="text-sm uppercase tracking-widest text-slate-500">
+              Technology
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="py-16 md:py-24 bg-background-light dark:bg-background-dark"
+      id="about"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row gap-12 lg:gap-16 items-center">
+          <div class="lg:w-1/2 text-center lg:text-left">
+            <span
+              class="text-primary font-semibold tracking-widest uppercase text-xs sm:text-sm"
+              >Who We Are</span
+            >
+            <h2
+              class="font-display text-3xl md:text-5xl mt-4 mb-6 md:mb-8 leading-tight"
+            >
+              Born from Passion for Quality Pasta
+            </h2>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed mb-6"
+            >
+              Pacific Global is a greenfield pasta manufacturing company
+              established in 2015, with our state-of-the-art Italian dry pasta
+              plant operational since 2017–2018 in Pithampur Industrial Area.
+            </p>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed"
+            >
+              We produce high-quality dry pasta, ready-to-eat formats, breakfast
+              cereals, and durum wheat-based products for national FMCG
+              partners.
+            </p>
+          </div>
+          <div class="lg:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
+            <div
+              class="p-6 border border-slate-200 dark:border-slate-800 rounded-xl bg-white dark:bg-surface-dark shadow-sm"
+            >
+              <p class="text-[10px] uppercase text-slate-400 font-bold mb-1">
+                Location
+              </p>
+              <p class="font-medium text-base">Pithampur, Madhya Pradesh</p>
+            </div>
+            <div
+              class="p-6 border border-slate-200 dark:border-slate-800 rounded-xl bg-white dark:bg-surface-dark shadow-sm"
+            >
+              <p class="text-[10px] uppercase text-slate-400 font-bold mb-1">
+                Technology
+              </p>
+              <p class="font-medium text-base">Italian Dry Pasta Plant</p>
+            </div>
+            <div
+              class="p-6 border border-slate-200 dark:border-slate-800 rounded-xl bg-white dark:bg-surface-dark shadow-sm"
+            >
+              <p class="text-[10px] uppercase text-slate-400 font-bold mb-1">
+                FSSAI
+              </p>
+              <p class="font-medium text-base">Licensed &amp; Certified</p>
+            </div>
+            <div
+              class="p-6 border border-slate-200 dark:border-slate-800 rounded-xl bg-white dark:bg-surface-dark shadow-sm"
+            >
+              <p class="text-[10px] uppercase text-slate-400 font-bold mb-1">
+                GST
+              </p>
+              <p class="font-medium text-base">Registered</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="py-16 md:py-24 bg-slate-50 dark:bg-[#0a0a0a]"
+      id="portfolio"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 md:mb-16">
+          <span
+            class="text-primary font-semibold tracking-widest uppercase text-xs sm:text-sm"
+            >Our Portfolio</span
+          >
+          <h2 class="font-display text-3xl md:text-5xl mt-4 mb-4">
+            What We Make
+          </h2>
+          <div class="w-16 h-1 bg-primary mx-auto"></div>
+        </div>
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"
+        >
+          <div
+            class="group relative overflow-hidden bg-surface-dark rounded-2xl p-8 transition-all duration-300 border border-white/5"
+          >
+            <div
+              class="mb-6 inline-block p-4 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors"
+            >
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >restaurant_menu</span
+              >
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Dry Pasta</h3>
+            <p class="text-slate-400 leading-relaxed text-sm">
+              Premium and masala variants in multiple shapes like Penne,
+              Fusilli, and Macaroni.
+            </p>
+          </div>
+          <div
+            class="group relative overflow-hidden bg-surface-dark rounded-2xl p-8 transition-all duration-300 border border-white/5"
+          >
+            <div
+              class="mb-6 inline-block p-4 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors"
+            >
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >microwave</span
+              >
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Ready-to-Eat</h3>
+            <p class="text-slate-400 leading-relaxed text-sm">
+              Convenient, flavored pasta solutions crafted for modern lifestyle
+              and quick consumption.
+            </p>
+          </div>
+          <div
+            class="group relative overflow-hidden bg-surface-dark rounded-2xl p-8 transition-all duration-300 border border-white/5"
+          >
+            <div
+              class="mb-6 inline-block p-4 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors"
+            >
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >grain</span
+              >
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Cereals</h3>
+            <p class="text-slate-400 leading-relaxed text-sm">
+              Whole wheat dalia, bajra dalia, and nutrient-rich morning cereal
+              blends.
+            </p>
+          </div>
+          <div
+            class="group relative overflow-hidden bg-surface-dark rounded-2xl p-8 transition-all duration-300 border border-white/5"
+          >
+            <div
+              class="mb-6 inline-block p-4 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors"
+            >
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >ramen_dining</span
+              >
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Noodles</h3>
+            <p class="text-slate-400 leading-relaxed text-sm">
+              Fresh chow mein, vegetable hakka noodles, and gourmet asian-style
+              options.
+            </p>
+          </div>
+          <div
+            class="group relative overflow-hidden bg-surface-dark rounded-2xl p-8 transition-all duration-300 border border-white/5"
+          >
+            <div
+              class="mb-6 inline-block p-4 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors"
+            >
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >grass</span
+              >
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Vermicelli</h3>
+            <p class="text-slate-400 leading-relaxed text-sm">
+              Roasted vermicelli and seviyan, processed with precision for the
+              perfect texture.
+            </p>
+          </div>
+          <div
+            class="group relative overflow-hidden bg-surface-dark rounded-2xl p-8 transition-all duration-300 border border-white/5"
+          >
+            <div
+              class="mb-6 inline-block p-4 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors"
+            >
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >soup_kitchen</span
+              >
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Taste Makers</h3>
+            <p class="text-slate-400 leading-relaxed text-sm">
+              Dry seasoning and custom spice mixes designed to elevate the
+              culinary experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="py-16 md:py-20 bg-background-dark text-white diagonal-pattern relative"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span
+          class="text-primary font-semibold tracking-widest uppercase text-xs mb-4 block"
+          >Excellence in Every Step</span
+        >
+        <h2 class="font-display text-3xl md:text-5xl mb-12 md:mb-16">
+          Built for Precision. Certified for Safety.
+        </h2>
+        <div class="grid grid-cols-2 lg:grid-cols-6 gap-8 md:gap-10">
+          <div class="flex flex-col items-center">
+            <span class="material-symbols-outlined text-primary text-3xl mb-3"
+              >factory</span
+            >
+            <h4 class="text-[10px] font-bold uppercase tracking-wider">
+              Greenfield Facility
+            </h4>
+          </div>
+          <div class="flex flex-col items-center">
+            <span class="material-symbols-outlined text-primary text-3xl mb-3"
+              >location_on</span
+            >
+            <h4 class="text-[10px] font-bold uppercase tracking-wider">
+              Strategic Location
+            </h4>
+          </div>
+          <div class="flex flex-col items-center">
+            <span class="material-symbols-outlined text-primary text-3xl mb-3"
+              >verified</span
+            >
+            <h4 class="text-[10px] font-bold uppercase tracking-wider">
+              FSSAI Licensed
+            </h4>
+          </div>
+          <div class="flex flex-col items-center">
+            <span class="material-symbols-outlined text-primary text-3xl mb-3"
+              >description</span
+            >
+            <h4 class="text-[10px] font-bold uppercase tracking-wider">
+              GST Registered
+            </h4>
+          </div>
+          <div class="flex flex-col items-center">
+            <span class="material-symbols-outlined text-primary text-3xl mb-3"
+              >precision_manufacturing</span
+            >
+            <h4 class="text-[10px] font-bold uppercase tracking-wider">
+              Italian Tech
+            </h4>
+          </div>
+          <div class="flex flex-col items-center">
+            <span class="material-symbols-outlined text-primary text-3xl mb-3"
+              >local_shipping</span
+            >
+            <h4 class="text-[10px] font-bold uppercase tracking-wider">
+              Logistics Ready
+            </h4>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="py-16 md:py-24 bg-background-light dark:bg-background-dark"
+      id="brands"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2
+          class="font-display text-3xl md:text-4xl text-center mb-12 md:mb-16"
+        >
+          Trusted by National Brands
+        </h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12">
+          <div
+            class="p-8 md:p-10 border-l-4 border-primary bg-white dark:bg-surface-dark rounded-r-2xl shadow-sm"
+          >
+            <span
+              class="text-[10px] font-bold uppercase text-slate-400 tracking-widest"
+              >Our Brand</span
+            >
+            <h3
+              class="font-display text-4xl text-primary mt-4 mb-6 uppercase tracking-tighter"
+            >
+              Eatalia
+            </h3>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-base md:text-lg mb-8"
+            >
+              Premium pasta products crafted with Italian precision, offering
+              restaurant-quality results at home.
+            </p>
+            <a
+              class="inline-flex items-center gap-2 bg-primary text-white px-8 py-3 rounded hover:bg-opacity-90 transition-all font-semibold w-full sm:w-auto justify-center"
+              href="#"
+            >
+              Visit Eatalia
+              <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+          </div>
+          <div
+            class="p-8 md:p-10 border-l-4 border-slate-300 dark:border-slate-700 bg-white dark:bg-surface-dark rounded-r-2xl shadow-sm"
+          >
+            <span
+              class="text-[10px] font-bold uppercase text-slate-400 tracking-widest"
+              >Contract Manufacturing</span
+            >
+            <h3 class="font-display text-xl md:text-2xl mt-4 mb-6">
+              Manufacturing partner for leading FMCG brands
+            </h3>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-base md:text-lg mb-8"
+            >
+              Pacific Global serves as the manufacturing backbone for India's
+              leading brands, delivering consistent quality.
+            </p>
+            <a
+              class="inline-flex items-center gap-2 border border-slate-300 dark:border-slate-600 px-8 py-3 rounded hover:bg-slate-50 dark:hover:bg-slate-800 transition-all font-semibold w-full sm:w-auto justify-center"
+              href="#"
+            >
+              Become a Partner
+              <span class="material-symbols-outlined text-sm">handshake</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-16 md:py-24 bg-slate-50 dark:bg-surface-dark/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="font-display text-3xl md:text-4xl mb-4">
+            What the Market Says
+          </h2>
+          <p class="text-slate-500 text-sm">
+            Ratings sourced from public business listings
+          </p>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto"
+        >
+          <div
+            class="bg-white dark:bg-surface-dark p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800"
+          >
+            <div class="flex items-center justify-between mb-4 md:mb-6">
+              <span class="font-bold text-lg md:text-xl">Justdial</span>
+              <div class="flex text-primary">
+                <span class="material-symbols-outlined text-sm">star</span>
+                <span class="material-symbols-outlined text-sm">star</span>
+                <span class="material-symbols-outlined text-sm">star</span>
+                <span class="material-symbols-outlined text-sm">star</span>
+                <span class="material-symbols-outlined text-sm">star_half</span>
+              </div>
+            </div>
+            <p class="text-2xl md:text-3xl font-bold mb-2">4.7 / 5</p>
+            <p class="text-[10px] text-slate-500 mb-4 uppercase">
+              Based on 25 reviews
+            </p>
+            <p class="text-slate-600 dark:text-slate-400 italic text-sm">
+              "Pacific Global Pasta Factory, Pithampur"
+            </p>
+          </div>
+          <div
+            class="bg-white dark:bg-surface-dark p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800"
+          >
+            <div class="flex items-center justify-between mb-4 md:mb-6">
+              <span class="font-bold text-lg md:text-xl">IndiaMART</span>
+              <div class="flex text-primary">
+                <span class="material-symbols-outlined text-sm">star</span>
+                <span class="material-symbols-outlined text-sm">star</span>
+                <span class="material-symbols-outlined text-sm">star</span>
+                <span class="material-symbols-outlined text-sm">star</span>
+                <span class="material-symbols-outlined text-sm">star</span>
+              </div>
+            </div>
+            <p class="text-2xl md:text-3xl font-bold mb-2">5 / 5</p>
+            <p class="text-[10px] text-slate-500 mb-4 uppercase">
+              Based on verified rating
+            </p>
+            <p class="text-slate-600 dark:text-slate-400 italic text-sm">
+              "Manufacturer — Pasta &amp; Cereals, MP"
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="py-16 md:py-24 bg-white dark:bg-background-dark"
+      id="contact"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2
+          class="font-display text-3xl md:text-4xl text-center mb-12 md:mb-16"
+        >
+          Get In Touch
+        </h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+          <div class="space-y-10 text-center lg:text-left">
+            <div>
+              <h3 class="text-xl md:text-2xl font-bold mb-8">
+                Contact Information
+              </h3>
+              <div class="space-y-6 text-left">
+                <div class="flex gap-4">
+                  <span class="material-symbols-outlined text-primary"
+                    >place</span
+                  >
+                  <div>
+                    <p class="font-bold mb-1 text-sm">Address</p>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">
+                      57-A, Industrial Growth Center, A.K.V.N., Pithampur, Dhar
+                      – 454775, India
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-4">
+                  <span class="material-symbols-outlined text-primary"
+                    >schedule</span
+                  >
+                  <div>
+                    <p class="font-bold mb-1 text-sm">Hours</p>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">
+                      Monday–Saturday: 9:00 AM – 7:00 PM
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a
+              class="inline-flex items-center gap-2 bg-primary/10 text-primary px-6 py-3 rounded font-semibold hover:bg-primary/20 transition-all w-full justify-center lg:w-auto"
+              href="#"
+            >
+              <span class="material-symbols-outlined">map</span> View on Google
+              Maps
+            </a>
+          </div>
+          <div class="bg-slate-50 dark:bg-surface-dark p-6 md:p-12 rounded-2xl">
+            <form class="space-y-6">
+              <div class="grid grid-cols-1 gap-6">
+                <div>
+                  <label
+                    class="block text-xs font-medium mb-2 uppercase tracking-wider"
+                    >Name *</label
+                  >
+                  <input
+                    class="w-full bg-white dark:bg-background-dark border-slate-200 dark:border-slate-700 rounded-lg p-3 outline-none focus:ring-2 focus:ring-primary/50 text-sm"
+                    placeholder="Your full name"
+                    type="text"
+                  />
+                </div>
+                <div>
+                  <label
+                    class="block text-xs font-medium mb-2 uppercase tracking-wider"
+                    >Company</label
+                  >
+                  <input
+                    class="w-full bg-white dark:bg-background-dark border-slate-200 dark:border-slate-700 rounded-lg p-3 outline-none focus:ring-2 focus:ring-primary/50 text-sm"
+                    placeholder="Your business name"
+                    type="text"
+                  />
+                </div>
+              </div>
+              <div>
+                <label
+                  class="block text-xs font-medium mb-2 uppercase tracking-wider"
+                  >Message *</label
+                >
+                <textarea
+                  class="w-full bg-white dark:bg-background-dark border-slate-200 dark:border-slate-700 rounded-lg p-3 outline-none focus:ring-2 focus:ring-primary/50 text-sm"
+                  placeholder="How can we help you?"
+                  rows="4"
+                ></textarea>
+              </div>
+              <button
+                class="w-full bg-primary text-white font-bold py-4 rounded-lg hover:bg-opacity-90 transition-all uppercase tracking-widest text-sm"
+                type="submit"
+              >
+                Send Inquiry
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer
+      class="bg-background-dark text-slate-300 py-16 border-t border-white/5"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12 text-center sm:text-left"
+        >
+          <div>
+            <div
+              class="flex items-center justify-center sm:justify-start gap-2 text-white mb-6"
+            >
+              <span class="font-display text-xl font-bold">PACIFIC GLOBAL</span>
+            </div>
+            <p class="text-sm leading-relaxed mb-6">
+              Crafted in India, Inspired by Italy. Dedicated to manufacturing
+              excellence in the FMCG sector.
+            </p>
+          </div>
+          <div>
+            <h4 class="text-white font-bold mb-6">Company</h4>
+            <ul class="space-y-4 text-sm">
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Products</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Manufacturing</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-white font-bold mb-6">Brands</h4>
+            <ul class="space-y-4 text-sm">
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Eatalia</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >B2B Partners</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-white font-bold mb-6">Legal</h4>
+            <p class="text-xs mb-2">FSSAI: 10018026001291</p>
+            <p class="text-xs mb-2">GST: 23AARFP2762M1ZQ</p>
+          </div>
+        </div>
+        <div
+          class="pt-8 border-t border-white/5 flex flex-col items-center gap-6 text-[10px] text-slate-500"
+        >
+          <p class="text-center">© 2025 Pacific Global. All rights reserved.</p>
+          <div
+            class="flex items-center gap-2 bg-white/5 px-4 py-1.5 rounded-full border border-white/5"
+          >
+            <span class="w-2 h-2 rounded-full bg-green-500"></span>
+            Made with Italian Excellence
+          </div>
+        </div>
+      </div>
+    </footer>
+    <button
+      class="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-primary text-white shadow-lg flex items-center justify-center z-50 hover:scale-110 transition-transform"
+      onclick="document.documentElement.classList.toggle('dark')"
+    >
+      <span class="material-symbols-outlined">dark_mode</span>
+    </button>
+  </body>
+</html>
